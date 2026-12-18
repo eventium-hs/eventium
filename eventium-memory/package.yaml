@@ -32,7 +32,7 @@ when:
 dependencies:
   - base >= 4.20 && < 5
   - eventium-core >= 0.7.0 && < 0.8.0
-  - containers >= 0.6 && < 0.8
+  - containers >= 0.6 && < 0.9
   - mtl >= 2.2 && < 2.4
   - safe >= 0.3 && < 0.4
   - stm >= 2.5 && < 2.6
