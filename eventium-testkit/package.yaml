@@ -29,8 +29,8 @@ dependencies:
   - base >= 4.20 && < 5
   - eventium-core >= 0.7.0 && < 0.8.0
 
-  - aeson >= 1.5 && < 2.3
-  - extra >= 1.7 && < 1.8
+  - aeson >= 1.5 && < 2.4
+  - extra >= 1.7 && < 1.9
   - hspec >= 2.8 && < 2.12
   - monad-logger >= 0.3 && < 0.4
   - text >= 1.2 && < 2.2
